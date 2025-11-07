@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">S23 RTSP IMU</string>
+    <string name="start_rtsp">Start RTSP</string>
+    <string name="stop_rtsp">Stop RTSP</string>
+    <string name="start_http">Start HTTP</string>
+    <string name="stop_http">Stop HTTP</string>
+    <string name="rtsp_status">RTSP Status: Stopped</string>
+    <string name="http_status">HTTP Status: Stopped</string>
+    <string name="rtsp_url">RTSP URL: Not available</string>
+    <string name="http_url">HTTP URL: Not available</string>
+    <string name="imu_data">IMU Data</string>
+    <string name="camera_permission_required">Camera permission is required</string>
+    <string name="accelerometer">Accelerometer</string>
+    <string name="gyroscope">Gyroscope</string>
+    <string name="magnetometer">Magnetometer</string>
+</resources>
