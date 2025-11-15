@@ -1,0 +1,26 @@
+# YOLOv7-Tiny FPGA Accelerator - Python Dependencies
+# Compatible with Python 3.8+
+
+# Core dependencies
+numpy>=1.21.0,<2.0.0
+opencv-python>=4.5.0
+pyyaml>=6.0
+
+# Deep Learning
+torch>=1.13.0
+torchvision>=0.14.0
+
+# Utilities
+tqdm>=4.65.0
+pillow>=9.0.0
+
+# Development (optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.950
+
+# Jupyter (optional, for analysis)
+jupyter>=1.0.0
+matplotlib>=3.5.0
+seaborn>=0.11.0

@@ -1,0 +1,193 @@
+# YOLOv7-FPGA Accelerator .gitignore
+
+#==============================================================================
+# Vivado / Xilinx
+#==============================================================================
+*.log
+*.jou
+*.str
+*.pb
+*.dcp
+*.rpt
+*.txt~
+*.xpr~
+
+# Vivado project directories
+vivado_project/
+.Xil/
+.hbs/
+.cache/
+
+# Implementation files (too large)
+*.runs/impl_1/*.bit
+*.runs/impl_1/*.bin
+*.runs/impl_1/*.ltx
+
+# Synthesis outputs
+*.runs/synth_1/
+
+# Simulation
+*.sim/
+*.wdb
+*.wcfg
+
+# IP user files
+*.ip_user_files/
+
+# Hardware export
+*.xsa
+*.hwh
+
+#==============================================================================
+# Python
+#==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+#==============================================================================
+# C/C++
+#==============================================================================
+*.o
+*.ko
+*.obj
+*.elf
+*.bin
+*.hex
+*.d
+*.su
+*.mod
+*.mod.c
+*.symvers
+*.order
+modules.order
+Module.symvers
+
+# Compiled Object files
+*.slo
+*.lo
+
+# Compiled Dynamic libraries
+*.so.*
+*.dylib
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+#==============================================================================
+# RISC-V Firmware
+#==============================================================================
+sw/riscv_fw/firmware.elf
+sw/riscv_fw/firmware.bin
+sw/riscv_fw/firmware.dump
+
+#==============================================================================
+# Models & Weights (large files)
+#==============================================================================
+model/weights/*.bin
+model/weights/*.pt
+model/weights/*.pth
+model/weights/*.onnx
+*.weights
+
+# Keep config files
+!model/config/*.yaml
+!model/config/*.json
+
+#==============================================================================
+# Data & Results
+#==============================================================================
+data/
+datasets/
+results/
+outputs/
+*.jpg
+*.png
+*.mp4
+*.avi
+
+# Keep test images
+!tests/data/*.jpg
+!docs/**/*.png
+!docs/**/*.jpg
+
+#==============================================================================
+# OS
+#==============================================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+#==============================================================================
+# Logs & Temporary
+#==============================================================================
+*.log
+logs/
+tmp/
+temp/
+
+#==============================================================================
+# Documentation builds
+#==============================================================================
+docs/_build/
+docs/_static/
+docs/_templates/
+
+#==============================================================================
+# Deployment packages
+#==============================================================================
+deploy/*.tar.gz
+deploy/*.zip
+
+#==============================================================================
+# Backup files
+#==============================================================================
+*.bak
+*.backup
+*~
+
+#==============================================================================
+# Keep these files (explicit includes)
+#==============================================================================
+!.gitkeep
+!README.md
+!LICENSE
